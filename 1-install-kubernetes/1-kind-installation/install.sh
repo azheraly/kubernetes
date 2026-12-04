@@ -1,21 +1,22 @@
+#!/bin/bash
 
-#For AMD64 / x86_64
-[ $(uname -m) = x86_64 ] && curl -Lo ./kind https://kind.sigs.k8s.io/dl/v0.33.0/kind-linux-amd64
+# install kind
+[ $(uname -m) = x86_64 ] && curl -Lo ./kind https://kind.sigs.k8s.io/dl/v0.31.0/kind-linux-amd64
 chmod +x ./kind
 sudo mv ./kind /usr/local/bin/kind
-kind --version
 
-# Install  kubectl
+# verify kind installation
+kind version
 
+# install kubectl
 curl -LO "https://dl.k8s.io/release/$(curl -L -s https://dl.k8s.io/release/stable.txt)/bin/linux/amd64/kubectl"
 chmod +x kubectl
-mkdir -p ~/.local/bin
-mv ./kubectl ~/.local/bin/kubectl
+sudo mv kubectl /usr/local/bin/
 
+# verify kubectl
 kubectl version --client
 
-
-# create Kind Cluster config file 
+# create kind config file
 cat <<EOF > kind-config.yaml
 kind: Cluster
 apiVersion: kind.x-k8s.io/v1alpha4
@@ -24,7 +25,6 @@ nodes:
 - role: worker
 - role: worker
 EOF
-
 
 # create kubernetes cluster
 kind create cluster --name dev-cluster --config kind-config.yaml
