@@ -83,8 +83,8 @@ It is optimized for:
 
 ## Step 1: Clone the git repo
 
-git clone https://github.com/theshubhamgour/kubernetes-tutorial
-cd kubernetes-tutorial
+git clone git@github.com:azheraly/kubernetes.git
+cd kubernetes
 cd 1-install-kubernetes
 
 ---
@@ -131,8 +131,8 @@ kubeadm join <MASTER-IP>:6443 --token ... --discovery-token-ca-cert-hash sha256:
 
 ## Step 1: Copy script to worker
 
-git clone https://github.com/theshubhamgour/kubernetes-tutorial
-cd kubernetes-tutorial
+git clone git@github.com:azheraly/kubernetes.git
+cd kubernetes
 cd 1-install-kubernetes
 
 ---
