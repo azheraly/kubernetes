@@ -3,13 +3,11 @@
 # ☸️ Learn Kubernetes by Actually Building It
 
 
-ar this repo to save it for later. It also helps other learners find it.**
-
 </div>
 
 ---
 
-## 👋 Why this course?
+## 👋 Why this Repo?
 
 Many Kubernetes tutorials show you commands. This one shows you **why** they work and **what to do when they don't**.
 
