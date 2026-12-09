@@ -174,12 +174,3 @@ Learn more from the official Kubernetes docs:
 - [Install and set up kubectl](https://kubernetes.io/docs/tasks/tools/#kubectl)
 - [Use port forwarding to access applications](https://kubernetes.io/docs/tasks/access-application-cluster/port-forward-access-application-cluster/)
 
-
-
-If this helped you learn Kubernetes, please support the channel:
-
-- 📺 **[Subscribe on YouTube](https://www.youtube.com/shubhamgourtech?sub_confirmation=1)** for more free DevOps and cloud courses
-- 💼 **[Connect on LinkedIn](https://www.linkedin.com/in/theshubhamgour/)**
-- 📸 **[Follow on Instagram](https://www.instagram.com/theshubhamgour/)**
-
-#theshubhamgour #shubhamgour
