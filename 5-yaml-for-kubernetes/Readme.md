@@ -43,13 +43,13 @@ YAML is based on **key-value pairs**.
 Linux:
 
 ```bash
-name=shubham
+name=Azher
 ```
 
 YAML:
 
 ```yaml
-name: shubham
+name: Azher
 ```
 
 ---
@@ -72,7 +72,7 @@ Example:
 
 ```yaml
 ---
-name: shubham
+name: Azher
 age: 25
 ...
 ```
@@ -82,9 +82,9 @@ age: 25
 # Key Value Pairs
 
 ```yaml
-name: shubham
+name: Azher
 age: 25
-address: nagpur
+address: Islamabad
 ```
 
 ---
@@ -103,9 +103,9 @@ Another Example:
 
 ```yaml
 users:
-  - raju
-  - ghanshyam
-  - baburao
+  - Ali
+  - Khan
+  - Mirza
 ```
 
 ---
@@ -114,9 +114,9 @@ users:
 
 ```yaml
 user:
-  name: raju
+  name: Ali
   age: 25
-  address: nagpur
+  address: Islamabad
 ```
 
 ---
@@ -125,10 +125,10 @@ user:
 
 ```yaml
 user:
-  name: raju
+  name: Ali
   age: 25
   address:
-    current: nagpur
+    current: Islamabad
     residence: hyderabad
   group: devops
 ```
@@ -148,7 +148,7 @@ Examples:
 
 ```yaml
 {{group}} -> devops
-{{user.name}} -> raju
+{{user.name}} -> Ali
 {{user.address.residence}} -> hyderabad
 ```
 
@@ -164,7 +164,7 @@ Correct:
 
 ```yaml
 user:
-  name: raju
+  name: Ali
   age: 25
 ```
 
@@ -172,7 +172,7 @@ Incorrect:
 
 ```yaml
 user:
-name: raju
+name: Ali
 age: 25
 ```
 
