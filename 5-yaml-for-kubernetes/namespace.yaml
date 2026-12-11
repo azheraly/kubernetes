@@ -1,0 +1,10 @@
+# create namespace using YAML file
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: production
+  labels:
+    app: production
+
+
+# kubectl apply -f namespace.yaml
