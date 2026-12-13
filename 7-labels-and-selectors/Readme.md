@@ -72,7 +72,6 @@ ReplicaSets and Services use selectors to manage traffic and Pods.
 
 Happy Learning!
 
-YouTube: Shubham Gour Tech
 ---
 ---
 

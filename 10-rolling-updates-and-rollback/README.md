@@ -160,7 +160,6 @@ kubectl describe deployment nginx-deployment
 
 Happy Learning! 
 
-**Shubham Gour Tech**
 ---
 ---
 

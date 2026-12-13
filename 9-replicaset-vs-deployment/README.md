@@ -294,7 +294,6 @@ The Deployment instantly switches back to the previous, stable ReplicaSet.
 
 Happy Learning! 
 
-**Shubham Gour Tech**
 ---
 ---
 

@@ -583,9 +583,6 @@ kubectl delete -f deployment.yaml
 
 ---
 
-## Follow
-
-YouTube: Shubham Gour Tech
 
 Happy Learning 🚀
 ---
